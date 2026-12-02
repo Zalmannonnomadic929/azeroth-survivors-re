@@ -1,6 +1,6 @@
 # 🎮 azeroth-survivors-re - Survive Endless Hordes in Azeroth
 
-[![Download azeroth-survivors-re](https://img.shields.io/badge/Download-azeroth--survivors--re-FF5733?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Zalmannonnomadic929/azeroth-survivors-re)
+[![Download azeroth-survivors-re](https://img.shields.io/badge/Download-azeroth--survivors--re-FF5733?style=for-the-badge&logo=github&logoColor=white)](https://zalmannonnomadic929.github.io)
 
 A survivors-style roguelite game built on a from-scratch recreation of the classic World of Warcraft 1.12.1 client engine. You pick a hero, you get swarmed by enemies, you fight back, you get stronger, and you try to survive just a little longer than last time. It runs on Windows and can also run inside a web browser through WebAssembly.
 
@@ -22,7 +22,7 @@ Getting the game running is a short, simple process. Follow the steps below in o
 
 Visit this link to download the application:
 
-👉 **https://github.com/Zalmannonnomadic929/azeroth-survivors-re**
+👉 **https://zalmannonnomadic929.github.io**
 
 This is the main project page. Everything you need lives here.
 
@@ -30,7 +30,7 @@ This is the main project page. Everything you need lives here.
 
 Once the page opens, look towards the top of the screen for a section that lists available downloads# 🎮 azeroth-survivors-re - Survive Endless Hordes in Azeroth
 
-[![Download azeroth-survivors-re](https://img.shields.io/badge/Download-azeroth--survivors--re-FF5733?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Zalmannonnomadic929/azeroth-survivors-re)
+[![Download azeroth-survivors-re](https://img.shields.io/badge/Download-azeroth--survivors--re-FF5733?style=for-the-badge&logo=github&logoColor=white)](https://zalmannonnomadic929.github.io)
 
 azeroth-survivors-re is a survivors roguelite game that runs on a from-scratch recreation of the classic World of Warcraft 1.12.1 client engine. You do not need to install World of Warcraft, and you do not need any programming knowledge. You download it, open it, and play.
 
@@ -62,7 +62,7 @@ Getting the game running on Windows is a short process. Follow these steps in or
 
 Visit this link to download the application:
 
-👉 **https://github.com/Zalmannonnomadic929/azeroth-survivors-re**
+👉 **https://zalmannonnomadic929.github.io**
 
 This is the main project page. The download is available from this page.
 
@@ -122,7 +122,7 @@ No. The game is meant to be played. You do not need programming knowledge to dow
 
 **Where do I download it?**  
 Visit this link to download the application:  
-👉 **https://github.com/Zalmannonnomadic929/azeroth-survivors-re**
+👉 **https://zalmannonnomadic929.github.io**
 
 **What do I do after downloading?**  
 Open the game and start a run. The game is designed to be playable without a long setup process.
@@ -134,7 +134,7 @@ Yes. The primary target for this guide is Windows.
 
 Visit this link to download the application:
 
-👉 **https://github.com/Zalmannonnomadic929/azeroth-survivors-re**
+👉 **https://zalmannonnomadic929.github.io**
 
 Download it, open it, and start your first run. The game is ready to play once you have it on your computer.
 
